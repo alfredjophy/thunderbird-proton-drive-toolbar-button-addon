@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "name": "Proton Drive Toolbar Button",
+  "description": "Adds a Proton Drive button to the toolbar.",
+  "version": "1.2",
+  "author": "Alfred Jophy",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{3cd056e1-caf7-463c-8807-54cd22dab7ab}",
+      "strict_min_version": "102.0"
+    }
+  },
+  "icons": {
+    "948": "drive-logo-greyscale.svg"
+  },
+  "background": {
+    "scripts": [
+      "redirect.js"
+    ]
+  }
+}
